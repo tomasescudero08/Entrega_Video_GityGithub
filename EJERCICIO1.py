@@ -12,6 +12,8 @@ def limpiar_terminal():
     os.system("cls")
 limpiar_terminal()
 
+print("Cambio realizado el 20/08/2026 11:49 PM")
+
 def analizar_estudiantes(estudiantes1, estudiantes2):
     estudiantes1 = {i.lower() for i in estudiantes1}
     estudiantes2 = {i.lower() for i in estudiantes2}
