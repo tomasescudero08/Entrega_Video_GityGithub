@@ -14,6 +14,12 @@ limpiar_terminal()
 
 print("Cambio realizado el 20/08/2026 11:49 PM")
 
+edad=int(input("Ingrese su edad: "))
+if edad>=18:
+    print(f"Eres mayor de edad, tienes {edad} años")
+else:
+    print(f"Eres menor de edad, tienes {edad} años")
+    
 def analizar_estudiantes(estudiantes1, estudiantes2):
     estudiantes1 = {i.lower() for i in estudiantes1}
     estudiantes2 = {i.lower() for i in estudiantes2}
